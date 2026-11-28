@@ -36,15 +36,16 @@ The repository also contains an `android/` directory, which holds the Android ve
 ## Repository Structure
 
 ```text
+
 Corex-Aria/
 │
 ├── android/          # Android version
 │
-└── windows-tauri/    # Windows application
-    ├── src-tauri/    # Rust source code and Tauri configuration
-    ├── web/          # Web interface
-    ├── package.json
-    └── README.md
+├── src-tauri/        # Rust source code and Tauri configuration
+├── web/              # Web interface
+├── package.json
+└── README.md
+
 ```
 
 ## Installation and Building — Windows
